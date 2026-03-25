@@ -1,0 +1,242 @@
+.menu {
+  border-top: 1px solid rgb(217, 213, 213);
+  border-bottom: 1px solid rgb(217, 213, 213);
+  display: flex;
+  gap: 15px;
+  padding: 10px;
+  justify-content: center;
+  position: sticky;
+  top: 0px;
+  z-index: 1000;
+  background-color: white;
+  opacity: 1;
+  transition: opacity 1s ease, transform 1s ease;
+}
+.postsDiv {
+  justify-content: center;
+  display: flex;
+  margin-top: 50px;
+}
+.card {
+  width: 288px;
+  display: flex;
+  flex-direction: column;
+}
+.views {
+  color: grey;
+}
+.cardDiv {
+  display: flex;
+  justify-content: center;
+  width: 927px;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+.tags {
+  color: red;
+  margin-top: 17px;
+  font-weight: 600;
+}
+.title {
+  font-weight: 900;
+  font-size: 20px;
+  margin-top: 20px;
+}
+.text {
+  color: grey;
+  margin-top: 20px;
+}
+.date {
+  color: grey;
+}
+.autor {
+  font-weight: 900;
+}
+.div2 {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+p {
+  margin: 0;
+}
+.loadingImg {
+  width: 100px;
+  height: 100px;
+}
+.loadingDiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+.loadingDiv h1 {
+  font-weight: 900;
+  margin-top: 20px;
+}
+.logotypeDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.searchDiv img {
+  width: 20px;
+  height: 20px;
+}
+.searchDiv {
+  margin-right: 210px;
+}
+.imgDiv {
+  margin-right: 213px;
+}
+.LOGOTYPE {
+  margin-left: 42%;
+}
+.input {
+  padding: 3px;
+}
+.submit {
+  background-color: #d1d1d1;
+}
+.menuPart {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.dropdownDiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  top: 50px;
+  background-color: white;
+  opacity: 0.9;
+  width: 0px;
+  height: 0px;
+  overflow: hidden;
+  position: absolute;
+  transition: all 1s ease-in;
+}
+.dropdownSpan {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(232, 229, 229);
+}
+.menuPart:hover + .dropdownDiv {
+  height: 140px;
+  width: 130px;
+  border: 1px solid rgb(232, 229, 229);
+  padding: 20px 20px;
+}
+
+.dropdownDiv:hover {
+  height: 140px;
+  width: 130px;
+  border: 1px solid rgb(232, 229, 229);
+  padding: 20px 20px;
+}
+.dropdownSpan:hover {
+  color: #a2a0a0;
+  margin-left: 15px;
+  cursor: pointer;
+}
+.appearNewDiv {
+  display: none;
+  width: 500px;
+  height: 500px;
+  position: fixed;
+  background-color: white;
+  top: 60%;
+  left: 50%;
+  z-index: 1000;
+  transform: translate(-50%, -50%);
+}
+.appearNewDiv.active {
+  display: block;
+}
+.appearPart {
+  display: flex;
+  gap: 10px;
+
+  margin-top: 20px;
+}
+.popupDiv {
+  width: 350px;
+  margin-top: 15px;
+  padding-left: 72px;
+}
+.cardImg {
+  width: 299px;
+}
+.likeDiv {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 15px;
+}
+#likeBut {
+  font-size: 24px;
+  color: grey;
+  cursor: pointer;
+}
+#likeBut.active {
+  color: red;
+}
+#commentBut {
+  font-size: 24px;
+  color: black;
+}
+.commentInput {
+  margin-top: 10px;
+}
+.commentWord {
+  margin-left: 126px;
+  font-style: oblique;
+}
+.commentDiv {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.commentPopup {
+  background: white;
+  width: 350px;
+  margin-top: 15px;
+  position: fixed;
+  top: 100px;
+  left: 500px;
+  height: 350px;
+}
+.xButton {
+  margin-left: 332px;
+  cursor: pointer;
+}
+.girlImg {
+  width: 39px;
+  height: 39px;
+}
+.commentPart {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.comPlace {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #f3f2f2;
+  padding: 5px;
+  border-radius: 18px;
+}
+.comInput {
+  padding: 2px;
+}
+.inputPart {
+  left: 20px;
+  display: flex;
+  top: 308px;
+  align-items: center;
+  gap: 8px;
+  position: absolute;
+}
